@@ -3,3 +3,7 @@
 - Nazwa projektu: TwojaNazwaProjektu
 - Technologia: React Native / Flutter / NativeScript
 - Numer indeksu: 12345
+
+## Footer note
+Zmieniono opis aplikacji na main (ta linia ma spowodować konflikt).
+EOF
